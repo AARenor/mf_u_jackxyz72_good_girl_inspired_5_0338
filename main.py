@@ -6,7 +6,7 @@ TEXT = "80g perfumer's alcohol, 3g almond, 4g coffee, 2g tuberose, 2g jasmine sa
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
